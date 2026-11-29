@@ -5,6 +5,7 @@ description: >-
   Emre Bayraktar, Bilgi Sistemleri Denetçisi Adayı. BT denetimi
   çalışma defteri. CISA sertifikası yoktur.
 kicker: Emre Bayraktar · Bilgi Sistemleri Denetçisi Adayı
+isaca_rozet: true
 permalink: /
 ---
 

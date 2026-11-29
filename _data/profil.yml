@@ -56,4 +56,12 @@ deneyim:
       hazırladım. Örnek bir bankanın AWS ortamı için bir denetim
       çalışması yaptım. Rapor metinleri bu sitede yayımlanmaz.
 
+uyelikler:
+  - ad: ISACA
+    aciklama: ISACA (Information Systems Audit and Control Association) üyesiyim, 29 Kasım 2026.
+    gorsel: /assets/images/isaca-uyelik-kucuk.webp
+    gorsel_jpg: /assets/images/isaca-uyelik-kucuk.jpg
+    tam: /assets/images/isaca-uyelik.webp
+    alt: Necdet Emre Bayraktar’ın 29 Kasım 2026 tarihli ISACA üyelik belgesi
+
 sertifikalar: []

@@ -79,6 +79,29 @@
   {% endif %}
 </section>
 
+<section class="profil-blok" id="uyelikler" aria-labelledby="uyelik-baslik">
+  <h2 id="uyelik-baslik">Üyelikler</h2>
+  {% if sd_profil.uyelikler == nil or sd_profil.uyelikler.size == 0 %}
+  <p class="empty">Yayımlanmış üyelik kaydı yok.</p>
+  {% else %}
+  {% for kayit in sd_profil.uyelikler %}
+  <p>{{ kayit.aciklama }}</p>
+  {% if kayit.gorsel %}
+  <a class="sertifika-onizleme" href="{{ kayit.tam | relative_url }}" target="_blank" rel="noopener">
+    <picture>
+      {% if kayit.gorsel_jpg %}
+      <source srcset="{{ kayit.gorsel | relative_url }}" type="image/webp">
+      <img src="{{ kayit.gorsel_jpg | relative_url }}" alt="{{ kayit.alt }}" width="600" height="464">
+      {% else %}
+      <img src="{{ kayit.gorsel | relative_url }}" alt="{{ kayit.alt }}" width="600" height="464">
+      {% endif %}
+    </picture>
+  </a>
+  {% endif %}
+  {% endfor %}
+  {% endif %}
+</section>
+
 <section class="profil-blok" id="sertifikalar" aria-labelledby="sertifika-baslik">
   <h2 id="sertifika-baslik">Sertifikalar</h2>
   {% if sd_profil.sertifikalar.size == 0 %}

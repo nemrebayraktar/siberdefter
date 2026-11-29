@@ -1186,3 +1186,64 @@ a:hover {
     grid-template-columns: 1fr;
   }
 }
+
+.uye-rozet-satir {
+  margin: 0 0 0.95rem;
+}
+
+.page-head .deck + .uye-rozet-satir {
+  margin-top: -0.15rem;
+}
+
+.uye-rozet {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.22rem 0.72rem 0.22rem 0.58rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--accent);
+  background: var(--code-bg);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.uye-rozet::before {
+  content: "";
+  flex: 0 0 0.42rem;
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 50%;
+  background: var(--accent-line);
+}
+
+a.uye-rozet:hover {
+  color: var(--accent-hover);
+  border-color: var(--accent-line);
+}
+
+.sertifika-onizleme {
+  display: block;
+  max-width: 28rem;
+  margin: 0.85rem 0 0;
+  padding: 0.5rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  line-height: 0;
+}
+
+.sertifika-onizleme img {
+  width: 100%;
+  height: auto;
+  border-radius: calc(var(--radius) - 4px);
+  background: #fff;
+}
+
+.sertifika-onizleme:hover {
+  border-color: var(--accent-line);
+}

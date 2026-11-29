@@ -3,7 +3,8 @@ layout: page
 title: Emre Bayraktar
 permalink: /hakkinda/
 description: Emre Bayraktar, Bilgi Sistemleri Denetçisi Adayı. CISA sertifikası yoktur.
-ozet: Bilgi Sistemleri Denetçisi Adayı. Yazılım mühendisliği mezunu. CISA sertifikası yoktur; sınav hedefi 2027 başı.
+ozet: Bilgi Sistemleri Denetçisi Adayı. ISACA üyesi (Kasım 2026). Yazılım mühendisliği mezunu. CISA sertifikası yoktur; sınav hedefi 2027 başı.
+isaca_rozet: true
 kod: SD-H-01
 profil: true
 isaret: "👤"

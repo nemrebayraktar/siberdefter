@@ -14,6 +14,7 @@ layout: default
     {% endif %}
     <h1>{% if page.isaret %}<span class="isaret" aria-hidden="true">{{ page.isaret }}</span> {% endif %}{{ page.title }}</h1>
     {% if page.ozet %}<p class="deck">{{ page.ozet }}</p>{% endif %}
+    {% if page.isaca_rozet %}{% include isaca-rozet.html %}{% endif %}
   </header>
   {{ content }}
   {% if page.kartlar %}
