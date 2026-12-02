@@ -19,6 +19,26 @@
   github: "https://github.com/nemrebayraktar/sessiz-yorunge"
   github_yazi: "github.com/nemrebayraktar/sessiz-yorunge"
 
+- id: flood-detector
+  baslik: Flood Detector
+  ozet: >-
+    Ağ trafiğini canlı ya da kayıt dosyasından izleyip TCP SYN, UDP,
+    ICMP ve amplification flood/DoS saldırılarını tespit eden bir mavi
+    takım (savunma) aracıdır. Telegram'a uyarı atar, SIEM'e uygun log
+    yazar ve Linux, macOS ve Windows için güvenlik duvarı kuralları üretir.
+  amac: >-
+    Ağ güvenliği ve saldırı tespiti üzerine uygulamalı bir laboratuvar
+    projesi olarak yazıldı.
+  etiketler:
+    - Python
+    - Ağ güvenliği
+    - DoS tespiti
+    - SIEM
+  canli: "https://github.com/nemrebayraktar/flood-detector/releases/tag/v0.3.0"
+  canli_yazi: v0.3.0 sürümü
+  github: "https://github.com/nemrebayraktar/flood-detector"
+  github_yazi: "github.com/nemrebayraktar/flood-detector"
+
 - id: pdr-haftalik-takip
   baslik: PDR haftalık takip
   ozet: >-
