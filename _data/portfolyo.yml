@@ -39,6 +39,30 @@
   github: "https://github.com/nemrebayraktar/flood-detector"
   github_yazi: "github.com/nemrebayraktar/flood-detector"
 
+- id: wifi-detector
+  baslik: Wifi Detector
+  ozet: >-
+    Monitor modundaki bir Wi-Fi kartıyla kablosuz ağı dinleyen bir mavi
+    takım sensörüdür. Deauth, disassociation flood, evil twin, BSSID
+    taklidi (sahte MAC), Karma/MANA, sahte kanal değiştirme (CSA),
+    auth/association flood, beacon flood ve saldırı zinciri olmak üzere
+    9 saldırı türünü tespit eder. Uyarılar Türkçe ve İngilizcedir;
+    terminale, Telegram'a, masaüstü bildirimine ve Sentinel Console
+    paneline gider. Ağın güvenliğine A–F arası not verir.
+  amac: >-
+    Kablosuz ağ saldırılarını tanımak için uygulamalı bir laboratuvar
+    projesi olarak yazıldı. Benzetilmiş saldırılarla test edildi; gerçek
+    adaptörle test henüz sürüyor.
+  etiketler:
+    - Python
+    - Kablosuz güvenlik
+    - Saldırı tespiti
+    - Mavi takım
+  canli: "https://github.com/nemrebayraktar/wifi-detector/releases/tag/v0.1.0"
+  canli_yazi: v0.1.0 sürümü
+  github: "https://github.com/nemrebayraktar/wifi-detector"
+  github_yazi: "github.com/nemrebayraktar/wifi-detector"
+
 - id: pdr-haftalik-takip
   baslik: PDR haftalık takip
   ozet: >-
